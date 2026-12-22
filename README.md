@@ -1,5 +1,7 @@
 # Coding Standards Skills
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A collection of skills for AI coding agents — language-agnostic design patterns and programming principles with progressive disclosure.
 
 ## Why This Exists
@@ -77,4 +79,4 @@ This keeps the default context small while providing full detail when needed.
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
